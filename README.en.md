@@ -4,6 +4,25 @@
 
 </div>
 
+## Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Sensor fusion] --> B[SLAM]
+    B --> C[Occupancy grid]
+    C --> D[A* global planning]
+    D --> E[DWA local planning]
+    E --> F[Velocity control]
+```
+
+
+
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
 <div align="center">

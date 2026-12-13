@@ -4,6 +4,25 @@
 
 </div>
 
+## 示範 · Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="示範 · Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[感測融合] --> B[SLAM]
+    B --> C[佔據柵格]
+    C --> D[A* 全域規劃]
+    D --> E[DWA 區域規劃]
+    E --> F[速度控制]
+```
+
+
+
 **Language:** [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md) [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md)
 
 <div align="center">
